@@ -17,7 +17,7 @@ Visit: **[httpstatusrabbits.com](https://httpstatusrabbits.com)**
 
 ### Prerequisites
 
-- Node.js 18+ and npm
+- Node.js 22.23.4+ and npm
 
 ### Installation
 
@@ -72,7 +72,7 @@ This site is configured for deployment to Cloudflare Pages.
 3. Configure build settings:
    - **Build command**: `npm run build`
    - **Build output directory**: `dist`
-   - **Node version**: 18 or higher
+   - **Node version**: 22.23.4 or higher
 4. Deploy!
 
 ### Via Wrangler CLI
